@@ -4,8 +4,7 @@ To run the BTU, you will a Linux environment with the following software/package
 
 2) Python 2.7.x with the following packages: os, sys, getopt, shutil, json, subprocess, numpy, magic
 
-
-
+3) NIST NBIS software: http://www.nist.gov/itl/iad/ig/nbis.cfm (amd 64bit pre-compiled binaries will be included in the BTU repo).
 
 
 
