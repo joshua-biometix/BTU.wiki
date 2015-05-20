@@ -17,3 +17,9 @@ For example:
               python btu_convert.py -i file.eft  -f wsq -o file_new.eft
 
 
+You can also specify an input directory and output directory to process a number of NIST files at once with:
+
+
+              python btu_convert.py -i /home/user/input_dir/  -f wsq -o /home/user/output_dir/
+
+
