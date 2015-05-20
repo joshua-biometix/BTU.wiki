@@ -1,0 +1,14 @@
+To run the BTU, you will a Linux environment with the following software/packages/BASH command line utilities installed:
+
+1) convert - convert between image formats as well as resize an image, blur, crop, despeckle, dither, draw on, flip, join, re-sample, and much more.
+
+2) Python 2.7.x with the following packages: os, sys, getopt, shutil, json, subprocess, numpy, magic
+
+
+
+
+
+
+              python btu_convert.py -i <input_file>  -f <image_format> [-o <output_file>]
+
+              e.g. python btu_convert.py -i file.eft  -f wsq file_new.eft
