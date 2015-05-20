@@ -14,6 +14,6 @@ python btu_convert.py -i <input_file>  -f <image_format> [-o <output_file>]
 
 For example:
 
-              python btu_convert.py -i file.eft  -f wsq file_new.eft
+              python btu_convert.py -i file.eft  -f wsq -o file_new.eft
 
 
