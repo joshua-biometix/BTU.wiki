@@ -8,6 +8,10 @@ To run the BTU, you will a Linux environment with the following software/package
 
 
 
-              python btu_convert.py -i <input_file>  -f <image_format> [-o <output_file>]
+The following command format is used to execute the BTU (via the terminal):
 
-              e.g. python btu_convert.py -i file.eft  -f wsq file_new.eft
+python btu_convert.py -i <input_file>  -f <image_format> [-o <output_file>]
+
+e.g. python btu_convert.py -i file.eft  -f wsq file_new.eft
+
+
