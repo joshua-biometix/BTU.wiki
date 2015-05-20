@@ -12,6 +12,8 @@ The following command format is used to execute the BTU (via the terminal):
 
 python btu_convert.py -i <input_file>  -f <image_format> [-o <output_file>]
 
-e.g. python btu_convert.py -i file.eft  -f wsq file_new.eft
+For example:
+
+              python btu_convert.py -i file.eft  -f wsq file_new.eft
 
 
