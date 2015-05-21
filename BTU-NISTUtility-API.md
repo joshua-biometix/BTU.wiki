@@ -11,7 +11,8 @@ image_format - string literal: image format to be stored in new NIST file(s)
 
 convert_options - map: options such as which finger indexes to include/exclude in new NIST file(s)
 
-Example:
+
+Example code:
 
    import NISTutility as nu
    convert_options={ 'include_finger_index':{1,2,3,4}   }
