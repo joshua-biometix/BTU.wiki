@@ -14,12 +14,24 @@ convert_options - map: options such as which finger indexes to include/exclude i
 
 Example code:
 
-1) Include finger indexes of 1-4 only in a new NIST file with "jpeg" images stored. 
+
+1) Include all fingers in a new NIST file with "jpeg" images stored. 
+
+   import NISTutility as nu
+   nu.convertNIST("test.eft", "jpeg", "test_new.eft")
+
+
+2) Include finger indexes of 1-4 only in a new NIST file with "jpeg" images stored. 
 
    import NISTutility as nu
    convert_options={ 'include_finger_index':{1,2,3,4}   }
    nu.convertNIST("test.eft", "jpeg", "test_new.eft", convert_options)
 
 
+3) For all files in a source directory, create new files including finger indexes of 1-5 only with "jpeg" images stored. 
+
+   import NISTutility as nu
+   convert_options={ 'include_finger_index':{1,2,3,4}   }
+   nu.convertNIST("test.eft", "jpeg", "test_new.eft", convert_options)
 
 
